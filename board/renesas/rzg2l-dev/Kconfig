@@ -1,0 +1,60 @@
+if TARGET_RZG2L_DEV
+
+config SYS_SOC
+	default "rmobile"
+
+config SYS_BOARD
+	default "rzg2l-dev"
+
+config SYS_VENDOR
+	default "renesas"
+
+config SYS_CONFIG_NAME
+	default "rzg2l-dev"
+
+config DEFAULT_IPL_IMAGE_SIZE
+	int "Default IPL image size"
+	default 4194304
+	depends on R9A07G044L
+	help
+	  Defines the default IPL image size
+
+config CMD_DTBOINFO
+	bool "Get information about dtbo"
+	default y
+	depends on R9A07G044L
+	help
+	  Get information about dtbo
+
+endif
+
+if TARGET_SMARC_RZG2L
+
+config SYS_SOC
+	default "rmobile"
+
+config SYS_BOARD
+	default "rzg2l-dev"
+
+config SYS_VENDOR
+	default "renesas"
+
+config SYS_CONFIG_NAME
+	default "smarc-rzg2l"
+
+config DEFAULT_IPL_IMAGE_SIZE
+	int "Default IPL image size"
+	default 4194304
+	depends on R9A07G044L
+	help
+	  Defines the default IPL image size
+
+config CMD_DTBOINFO
+	bool "Get information about dtbo"
+	default y
+	depends on R9A07G044L
+	help
+	  Get information about dtbo
+
+endif
+

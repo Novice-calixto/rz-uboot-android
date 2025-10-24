@@ -1,0 +1,30 @@
+if TARGET_RZG2L_VERSA
+
+config SYS_SOC
+	default "rmobile"
+
+config SYS_BOARD
+	default "rzg2l-versa"
+
+config SYS_VENDOR
+	default "calixto"
+
+config SYS_CONFIG_NAME
+	default "rzg2l-versa"
+
+config DEFAULT_IPL_IMAGE_SIZE
+	int "Default IPL image size"
+	default 4194304
+	depends on R9A07G044L
+	help
+	  Defines the default IPL image size
+
+config CMD_DTBOINFO
+	bool "Get information about dtbo"
+	default y
+	depends on R9A07G044L
+	help
+	  Get information about dtbo
+
+endif
+

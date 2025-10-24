@@ -1,0 +1,29 @@
+if TARGET_HIHOPE_RZG2
+
+config SYS_SOC
+	default "rmobile"
+
+config SYS_BOARD
+	default "hihope-rzg2"
+
+config SYS_VENDOR
+	default "hoperun"
+
+config SYS_CONFIG_NAME
+	default "hihope-rzg2"
+
+config DEFAULT_IPL_IMAGE_SIZE
+	int "Default IPL image size"
+	 default 4194304
+	 depends on R8A774B1 || R8A774A1
+	 help
+	   Defines the default IPL image size.
+
+config CMD_DTBOINFO
+	bool "Get information about dtbo"
+	 default y
+	 depends on R8A774B1 || R8A774A1
+	 help
+	   Get information about dtbo
+
+endif
